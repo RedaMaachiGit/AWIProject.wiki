@@ -4,7 +4,7 @@ Tout d'abords avant tout il faut bien s'assurer que l'on est à jour au niveau d
 Une fois que l'on est à jour et que l'on souhaite travailler sur une certaine fonctionnalité (une tache) il faut :
 
 1. Créer une branche qui correspond à cette tache avant de commencer toute modification
-    * Le nom d'une branche commence par AWINomDeLaFonctionnalite#NumeroDeTache (pas d'accent, pas de tiret, pas de caractères spéciaux...)
+    * Le nom d'une branche commence par AWINomDeLaFonctionnalite#NumeroDeTache (pas d'accent, pas de tiret, pas de caractères spéciaux sauf le dièze...)
 2. Faire toutes les modifications souhaitées organisé comme suit :
     * Des commits atomique et un push en fin de travail
 3. Une fois la tache terminé créer une pull request (sur GitHub)
