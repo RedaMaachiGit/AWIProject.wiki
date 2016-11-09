@@ -3,6 +3,8 @@ Tout d'abords avant tout il faut bien s'assurer que l'on est à jour au niveau d
 
 Une fois que l'on est à jour et que l'on souhaite travailler sur une certaine fonctionnalité (une tache) il faut :
 
+0. Vérifier qu'une entrée correspond à notre tache sur l'onglet Issue (Sinon on la crée et on retiens son numéro)
+
 1. Créer une branche qui correspond à cette tache avant de commencer toute modification
     * Le nom d'une branche commence par AWINomDeLaFonctionnalite#NumeroDeTache (pas d'accent, pas de tiret, pas de caractères spéciaux sauf le dièze...)
 2. Faire toutes les modifications souhaitées organisé comme suit :
